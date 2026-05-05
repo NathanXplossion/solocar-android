@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f2f2f2"
+    android:padding="16dp">
+
+    <!-- Título de bienvenida -->
+    <TextView
+        android:id="@+id/txtBienvenida"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¡Bienvenido a SOLOCAR!"
+        android:textSize="24sp"
+        android:textColor="#0d0d0d"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="40dp"/>
+
+    <!-- Subtítulo -->
+    <TextView
+        android:id="@+id/txtSubtitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Furgones, carrocerías y camiones FAW"
+        android:textSize="16sp"
+        android:textColor="#88898c"
+        app:layout_constraintTop_toBottomOf="@id/txtBienvenida"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Botón Catálogo -->
+    <Button
+        android:id="@+id/btnCatalogo"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:text="VER CATÁLOGO"
+        android:textColor="#f2f2f2"
+        android:backgroundTint="#730d15"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/txtSubtitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="40dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"/>
+
+    <!-- Botón Cotizar -->
+    <Button
+        android:id="@+id/btnCotizar"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:text="SOLICITAR COTIZACIÓN"
+        android:textColor="#f2f2f2"
+        android:backgroundTint="#d92534"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/btnCatalogo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"/>
+
+    <!-- Botón Contacto -->
+    <Button
+        android:id="@+id/btnContacto"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:text="CONTACTAR ASESOR"
+        android:textColor="#0d0d0d"
+        android:backgroundTint="#f2f2f2"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/btnCotizar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"/>
+
+    <!-- Footer con datos de contacto -->
+    <TextView
+        android:id="@+id/txtFooter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📞 601 234 5678\n📧 ventas@solocar.com.co"
+        android:textSize="14sp"
+        android:textColor="#88898c"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="30dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
